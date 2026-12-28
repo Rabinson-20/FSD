@@ -1,0 +1,146 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Add Product Page */
+.add-product-page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #e8f5e9, #f7fbf7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Form Card */
+.add-product-card {
+  width: 100%;
+  max-width: 620px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(20, 83, 45, 0.12);
+  box-sizing: border-box;
+}
+
+/* Heading */
+.add-product-card h2 {
+  text-align: center;
+  color: #176b3a;
+  font-family: 'Poppins', sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+/* Description */
+.add-product-card > p {
+  text-align: center;
+  color: #718078;
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+
+/* Form Layout */
+.add-product-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Labels */
+.add-product-card label {
+  color: #294b35;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+/* Inputs and Dropdowns */
+.add-product-card input,
+.add-product-card select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #d9e6dc;
+  border-radius: 10px;
+  background: #fafffa;
+  color: #263b2d;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+/* Placeholder */
+.add-product-card input::placeholder {
+  color: #a1afa5;
+  font-size: 13px;
+}
+
+/* Focus Effect */
+.add-product-card input:focus,
+.add-product-card select:focus {
+  border-color: #219653;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(33, 150, 83, 0.12);
+}
+
+/* Add Product Button */
+.add-product-card button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 18px;
+  background: linear-gradient(135deg, #219653, #176b3a);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-product-card button:hover {
+  background: #12552e;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(23, 107, 58, 0.2);
+}
+
+/* Back to Dashboard Link */
+.add-product-card a {
+  display: block;
+  text-align: center;
+  margin-top: 22px;
+  color: #176b3a;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.add-product-card a:hover {
+  color: #219653;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .add-product-page {
+    padding: 20px 12px;
+  }
+
+  .add-product-card {
+    padding: 25px 20px;
+  }
+
+  .add-product-card h2 {
+    font-size: 23px;
+  }
+}

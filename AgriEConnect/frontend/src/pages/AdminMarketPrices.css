@@ -1,0 +1,269 @@
+
+/* =================================
+   ADMIN MARKET PRICE MANAGEMENT
+================================= */
+
+.admin-market-page {
+  min-height: 100vh;
+  background: #f3f7f3;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #26352b;
+}
+
+/* Header */
+
+.admin-market-header {
+  background: linear-gradient(120deg, #14532d, #21864b);
+  color: #ffffff;
+  padding: 22px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.admin-market-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.admin-market-header a {
+  color: #176b3a;
+  background: #ffffff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.admin-market-header a:hover {
+  background: #e5f5e9;
+  transform: translateY(-2px);
+}
+
+/* Main Content */
+
+.admin-market-content {
+  width: 90%;
+  max-width: 1350px;
+  margin: auto;
+  padding: 35px 0 50px;
+}
+
+.admin-market-content h1 {
+  color: #14532d;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.admin-market-content > p {
+  color: #718078;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+/* Cards */
+
+.admin-market-card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 14px;
+  margin-bottom: 28px;
+  box-shadow: 0 4px 18px rgba(25, 70, 40, 0.07);
+  border: 1px solid #e5eee6;
+}
+
+.admin-market-card h3 {
+  color: #176b3a;
+  font-size: 20px;
+  margin: 0 0 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e8eee9;
+}
+
+/* Add Price Form */
+
+.market-price-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.market-price-form input,
+.market-price-form select {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #d6e1d8;
+  border-radius: 8px;
+  background: #fbfdfb;
+  color: #26352b;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: 0.25s ease;
+}
+
+.market-price-form input:focus,
+.market-price-form select:focus {
+  border-color: #21864b;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(33, 134, 75, 0.12);
+}
+
+.market-price-form input::placeholder {
+  color: #98a49b;
+}
+
+/* Submit Button */
+
+.market-price-form button {
+  grid-column: 1 / -1;
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(120deg, #176b3a, #269653);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.market-price-form button:hover {
+  background: linear-gradient(120deg, #10532d, #176b3a);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(23, 107, 58, 0.2);
+}
+
+/* Success and Error Messages */
+
+.market-success,
+.market-error {
+  margin-top: 18px;
+  padding: 13px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.market-success {
+  color: #176b3a;
+  background: #e7f6eb;
+  border: 1px solid #bce4c7;
+}
+
+.market-error {
+  color: #b42318;
+  background: #fff0ee;
+  border: 1px solid #f3c4bf;
+}
+
+/* Price Records Table */
+
+.admin-market-table {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 18px;
+  border-radius: 10px;
+  border: 1px solid #e4ebe5;
+}
+
+.admin-market-table table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+.admin-market-table th {
+  background: #e8f4eb;
+  color: #14532d;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 16px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.admin-market-table td {
+  padding: 15px 16px;
+  border-bottom: 1px solid #edf1ed;
+  color: #4b5b50;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.admin-market-table tbody tr:hover {
+  background: #f5faf6;
+}
+
+.admin-market-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Loading and Empty State */
+
+.admin-market-card > p {
+  color: #718078;
+  font-size: 14px;
+  padding: 12px 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .admin-market-header {
+    padding: 18px 5%;
+  }
+
+  .admin-market-header h2 {
+    font-size: 20px;
+  }
+
+  .admin-market-content {
+    width: 92%;
+    padding-top: 25px;
+  }
+
+  .admin-market-content h1 {
+    font-size: 25px;
+  }
+
+  .admin-market-card {
+    padding: 20px;
+  }
+
+  .market-price-form {
+    grid-template-columns: 1fr;
+  }
+
+  .market-price-form button {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-market-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-market-header h2 {
+    font-size: 19px;
+  }
+
+  .admin-market-card {
+    padding: 16px;
+  }
+
+  .admin-market-card h3 {
+    font-size: 18px;
+  }
+}

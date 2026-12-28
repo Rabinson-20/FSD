@@ -1,0 +1,101 @@
+
+.buyer-orders-page {
+  min-height: 100vh;
+  background: #f4f8f3;
+  font-family: Arial, sans-serif;
+}
+
+.buyer-orders-header {
+  background: #176b38;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.buyer-orders-back {
+  color: white;
+  text-decoration: none;
+  background: #ffffff25;
+  padding: 10px 18px;
+  border-radius: 8px;
+}
+
+.buyer-orders-content {
+  padding: 40px 6%;
+}
+
+.buyer-orders-content h1 {
+  color: #176b38;
+  margin-bottom: 10px;
+}
+
+.buyer-orders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.buyer-order-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px #00000012;
+  border: 1px solid #e2eee3;
+}
+
+.buyer-order-card h3 {
+  color: #176b38;
+  margin-bottom: 18px;
+}
+
+.buyer-order-card p {
+  margin: 12px 0;
+  color: #444;
+}
+
+.buyer-order-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.buyer-order-status.pending {
+  background: #fff0c2;
+  color: #916400;
+}
+
+.buyer-order-status.confirmed {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.buyer-order-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.buyer-order-status.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.buyer-orders-error {
+  color: #dc2626;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .buyer-orders-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .buyer-orders-content {
+    padding: 25px 5%;
+  }
+}

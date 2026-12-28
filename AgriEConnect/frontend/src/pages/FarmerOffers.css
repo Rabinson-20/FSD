@@ -1,0 +1,126 @@
+
+.farmer-offers-page {
+  min-height: 100vh;
+  background: #f4f8f3;
+  font-family: 'Poppins', sans-serif;
+}
+
+.farmer-offers-header {
+  background: #176b38;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.farmer-offers-header h2 {
+  margin: 0;
+}
+
+.offers-back-button {
+  background: white;
+  color: #176b38;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.farmer-offers-content {
+  padding: 40px 6%;
+}
+
+.farmer-offers-content h1 {
+  color: #176b38;
+}
+
+.farmer-offers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.farmer-offer-card {
+  background: white;
+  padding: 24px;
+  border-radius: 13px;
+  border-left: 5px solid #27964d;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.farmer-offer-card h3 {
+  color: #176b38;
+}
+
+.farmer-offer-card p {
+  color: #555;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.offer-status {
+  font-weight: 700;
+  color: #176b38;
+}
+
+.offer-actions {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.offer-actions button {
+  padding: 11px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.accept-offer-button {
+  background: #198754;
+}
+
+.reject-offer-button {
+  background: #dc3545;
+}
+
+.counter-offer-section {
+  margin-top: 10px;
+}
+
+.counter-offer-section label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.counter-offer-section input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+}
+
+.counter-offer-button {
+  width: 100%;
+  margin-top: 10px;
+  background: #176b38;
+}
+
+.offers-message {
+  color: #176b38;
+  font-weight: 600;
+}
+
+.offers-error {
+  color: #c62828;
+  font-weight: 600;
+}

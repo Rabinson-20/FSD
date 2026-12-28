@@ -1,0 +1,167 @@
+
+.admin-crops-page {
+  min-height: 100vh;
+  background: #f4f8f4;
+  padding-bottom: 40px;
+  color: #24352a;
+}
+
+.admin-crops-header {
+  background: #176b3a;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.admin-crops-header h2 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.admin-crops-header a {
+  color: white;
+  text-decoration: none;
+  background: #ffffff20;
+  padding: 10px 16px;
+  border-radius: 7px;
+}
+
+.admin-crops-content {
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.admin-crops-content h1 {
+  color: #176b3a;
+  margin-bottom: 8px;
+}
+
+.admin-crops-content > p {
+  color: #68776c;
+  margin-bottom: 25px;
+}
+
+.admin-crops-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 15px #0000000c;
+  overflow: hidden;
+}
+
+.admin-crops-card h3 {
+  color: #176b3a;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.admin-crops-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.admin-crops-form input,
+.admin-crops-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5e1d7;
+  border-radius: 7px;
+  font-size: 14px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.admin-crops-form textarea {
+  grid-column: 1 / -1;
+  resize: vertical;
+}
+
+.admin-crops-form button {
+  background: #176b3a;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-crops-form button:hover {
+  background: #10542d;
+}
+
+.admin-crops-form button[type="button"] {
+  background: #64748b;
+}
+
+.admin-crops-table {
+  overflow-x: auto;
+}
+
+.admin-crops-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+.admin-crops-table th,
+.admin-crops-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e5ece6;
+  text-align: left;
+  font-size: 14px;
+}
+
+.admin-crops-table th {
+  background: #eaf4ec;
+  color: #176b3a;
+}
+
+.admin-crops-table button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  margin: 3px;
+  cursor: pointer;
+  color: white;
+  background: #176b3a;
+}
+
+.admin-crops-table button:last-child {
+  background: #dc3545;
+}
+
+.crop-success {
+  color: #16803c;
+  margin-top: 15px;
+}
+
+.crop-error {
+  color: #dc3545;
+  margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+  .admin-crops-form {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-crops-header {
+    padding: 18px;
+  }
+
+  .admin-crops-content {
+    padding: 0 12px;
+  }
+
+  .admin-crops-card {
+    padding: 17px;
+  }
+}

@@ -1,0 +1,13 @@
+target/
+.git/
+.gitignore
+.settings/
+.classpath
+.project
+.env
+.env.*
+!.env.example
+*.log
+HELP.md
+Dockerfile
+.dockerignore

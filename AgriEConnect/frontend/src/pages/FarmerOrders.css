@@ -1,0 +1,135 @@
+
+.farmer-orders-page {
+  min-height: 100vh;
+  background: #f4f8f3;
+  font-family: Arial, sans-serif;
+}
+
+.farmer-orders-header {
+  background: #176b38;
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.farmer-orders-back {
+  color: white;
+  text-decoration: none;
+  background: #ffffff25;
+  padding: 10px 18px;
+  border-radius: 8px;
+}
+
+.farmer-orders-content {
+  padding: 40px 6%;
+}
+
+.farmer-orders-content h1 {
+  color: #176b38;
+  margin-bottom: 10px;
+}
+
+.farmer-orders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.farmer-order-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px #00000012;
+  border: 1px solid #e2eee3;
+}
+
+.farmer-order-card h3 {
+  color: #176b38;
+  margin-bottom: 18px;
+}
+
+.farmer-order-card p {
+  margin: 12px 0;
+  color: #444;
+}
+
+.farmer-order-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.farmer-order-status.pending {
+  background: #fff0c2;
+  color: #916400;
+}
+
+.farmer-order-status.confirmed {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.farmer-order-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.farmer-order-status.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.farmer-confirm-button,
+.farmer-complete-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.farmer-confirm-button {
+  background: #176b38;
+}
+
+.farmer-complete-button {
+  background: #2563eb;
+}
+
+.farmer-confirm-button:disabled,
+.farmer-complete-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.farmer-orders-feedback {
+  background: #dcfce7;
+  color: #166534;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.farmer-orders-error {
+  color: #dc2626;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .farmer-orders-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .farmer-orders-content {
+    padding: 25px 5%;
+  }
+}

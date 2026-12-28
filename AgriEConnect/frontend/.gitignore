@@ -1,0 +1,52 @@
+
+# =====================================
+# React Frontend
+# =====================================
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# =====================================
+# Spring Boot Backend
+# =====================================
+sts-workspace/AgriEConnect/target/
+
+# =====================================
+# STS / Eclipse Workspace
+# =====================================
+sts-workspace/.metadata/
+sts-workspace/**/.settings/
+sts-workspace/**/.classpath
+sts-workspace/**/.project
+.metadata/
+.vscode/
+.idea/
+
+# =====================================
+# Environment Variables and Secrets
+# =====================================
+**/.env
+**/.env.*
+!**/.env.example
+**/application-local.properties
+
+# =====================================
+# Logs
+# =====================================
+*.log
+logs/
+
+# =====================================
+# Temporary Files
+# =====================================
+*.tmp
+*.temp
+*.bak
+.DS_Store
+Thumbs.db
+
+# =====================================
+# Unnecessary Workspace Folders
+# =====================================
+RemoteSystemsTempFiles/

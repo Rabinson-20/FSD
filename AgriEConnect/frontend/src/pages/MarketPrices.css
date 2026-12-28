@@ -1,0 +1,80 @@
+
+.market-prices-page {
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #f4f8f1;
+  font-family: Arial, sans-serif;
+}
+
+.market-prices-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.market-prices-header h2 {
+  color: #1b5e20;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.market-prices-header p {
+  color: #666;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.market-prices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.market-price-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e0eadb;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+  transition: 0.3s ease;
+}
+
+.market-price-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.market-price-card h3 {
+  color: #2e7d32;
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+.market-price-card p {
+  color: #444;
+  font-size: 15px;
+  margin: 12px 0;
+}
+
+.market-price-card .price-value {
+  color: #1b5e20;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.market-prices-message {
+  text-align: center;
+  margin-top: 35px;
+  color: #666;
+  font-size: 17px;
+}
+
+@media (max-width: 600px) {
+  .market-prices-page {
+    padding: 25px 15px;
+  }
+
+  .market-prices-header h2 {
+    font-size: 26px;
+  }
+}
+

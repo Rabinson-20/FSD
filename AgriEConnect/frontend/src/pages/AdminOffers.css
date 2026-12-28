@@ -1,0 +1,174 @@
+
+.admin-offers-page {
+  min-height: 100vh;
+  background: #f1f7f1;
+  font-family: Arial, sans-serif;
+}
+
+.admin-offers-header {
+  background: #176b3a;
+  color: white;
+  padding: 30px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.admin-offers-header h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+.admin-offers-header p {
+  margin: 0;
+  color: #e2f3e7;
+}
+
+.offers-back-button {
+  background: white;
+  color: #176b3a;
+  padding: 11px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.offers-back-button:hover {
+  background: #e2f3e7;
+}
+
+.admin-offers-content {
+  max-width: 1500px;
+  margin: auto;
+  padding: 35px 5%;
+}
+
+.offers-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: white;
+  padding: 22px 28px;
+  border-radius: 12px;
+  max-width: 270px;
+  border-left: 5px solid #219653;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  margin-bottom: 30px;
+}
+
+.offers-stat-icon {
+  font-size: 35px;
+}
+
+.offers-stat-card h2 {
+  margin: 0;
+  color: #176b3a;
+  font-size: 30px;
+}
+
+.offers-stat-card p {
+  margin: 5px 0 0;
+  color: #666;
+}
+
+.offers-table-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.offers-table-section h2 {
+  color: #176b3a;
+  margin: 0 0 22px;
+}
+
+.offers-table-container {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 9px;
+}
+
+.offers-table {
+  width: 100%;
+  min-width: 1200px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.offers-table th {
+  background: #176b3a;
+  color: white;
+  padding: 15px 13px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.offers-table td {
+  padding: 14px 13px;
+  border-bottom: 1px solid #e5eee7;
+  color: #444;
+  font-size: 14px;
+}
+
+.offers-table tbody tr:nth-child(even) {
+  background: #f7fbf7;
+}
+
+.offers-table tbody tr:hover {
+  background: #eaf5ec;
+}
+
+.offer-status-badge {
+  display: inline-block;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.offer-accepted {
+  background: #dcf5e5;
+  color: #176b3a;
+}
+
+.offer-rejected {
+  background: #ffe0e0;
+  color: #b42318;
+}
+
+.offer-countered {
+  background: #e8e1ff;
+  color: #5835a5;
+}
+
+.offer-pending {
+  background: #fff0c2;
+  color: #8a6100;
+}
+
+.offer-default {
+  background: #eeeeee;
+  color: #555;
+}
+
+.offers-error {
+  color: #c62828;
+}
+
+@media (max-width: 600px) {
+  .admin-offers-header h1 {
+    font-size: 23px;
+  }
+
+  .admin-offers-content {
+    padding: 22px 4%;
+  }
+
+  .offers-table-section {
+    padding: 16px;
+  }
+}

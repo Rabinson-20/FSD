@@ -1,0 +1,28 @@
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Spring Boot
+sts-workspace/AgriEConnect/target/
+
+# STS workspace
+sts-workspace/.metadata/
+.metadata/
+
+# Secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/application-local.properties
+
+# Logs
+*.log
+
+# Additional workspace folders
+.vscode/
+RemoteSystemsTempFiles/
+
+# Frontend production build
+frontend/dist/
